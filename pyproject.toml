@@ -33,7 +33,7 @@ dependencies = [
     'tiktoken == 0.8.0',
     'instructor == 1.7.2',
     'PyYAML == 6.0.1',
-    'python-dotenv == 1.0.1',
+    'python-dotenv == 1.2.2',
     'pypsexec == 0.3.0',
     'pydantic == 2.8.2',
     'openai == 1.65.2',
